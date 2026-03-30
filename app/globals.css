@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-soil: #2C1A0E;
+  --color-earth: #5C3D1E;
+  --color-harvest: #D48C2B;
+  --color-harvest-dark: #C07B20;
+  --color-field: #3A6B35;
+  --color-sky: #E8F4F0;
+  --color-cream: #FAF7F2;
+  --color-fog: #F0EBE3;
+  --color-danger: #C0392B;
+  --color-muted: #8C7B6B;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-ui: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --shadow-card: 0 1px 4px rgba(44,26,14,0.08), 0 4px 16px rgba(44,26,14,0.06);
+  --shadow-modal: 0 8px 32px rgba(44,26,14,0.18);
+  --shadow-btn: 0 2px 8px rgba(212,140,43,0.25);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #FAF7F2;
+  color: #2C1A0E;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', Georgia, serif;
+  line-height: 1.2;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track { background: #F0EBE3; }
+::-webkit-scrollbar-thumb { background: #8C7B6B; border-radius: 3px; }
