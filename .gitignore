@@ -22,12 +22,16 @@ yarn-debug.log*
 yarn-error.log*
 
 # OS
-.DS_Store
+**/.DS_Store
 Thumbs.db
 
 # IDE
 .vscode/
 .idea/
 
+# Next.js generated (auto-updated by Next.js, not for version control)
+next-env.d.ts
+
 # Planning docs (local only)
 plan/
+.vercel
