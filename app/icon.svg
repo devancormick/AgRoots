@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- field-green rounded square -->
+  <rect width="32" height="32" rx="7" fill="#3A6B35"/>
+
+  <!-- stem (above ground) -->
+  <path d="M16 7 L16 17" stroke="#FAF7F2" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- left leaf -->
+  <path d="M16 13 C13 11 9 12 10 15 C12 16 15 15 16 13Z" fill="#FAF7F2"/>
+
+  <!-- right leaf -->
+  <path d="M16 10 C19 8 23 9 22 12 C20 13 17 12 16 10Z" fill="#FAF7F2"/>
+
+  <!-- tap root (below ground) -->
+  <path d="M16 17 L16 27" stroke="#D48C2B" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- left lateral root -->
+  <path d="M16 21 C13 22 10 24 9 27" stroke="#D48C2B" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+  <!-- right lateral root -->
+  <path d="M16 21 C19 22 22 24 23 27" stroke="#D48C2B" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+</svg>
